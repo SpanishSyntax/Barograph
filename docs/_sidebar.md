@@ -1,6 +1,6 @@
 - **Overview**
   - [Introduction](README.md)
-  - [Why Barograph?](README.md#why-barograph-the-lore)
+  - [Why Barograph?](README.md#why-barograph)
   - [Core Features](README.md#core-features)
   - [Supported Backends](README.md#supported-backends)
 

@@ -11,7 +11,7 @@ Barograph is a lean, Unix-focused plot execution and figure-export engine design
 
 ---
 
-## Why "Barograph"? (The Lore)
+## Why "Barograph"?
 
 > **barograph** (`/ˈbær.ə.ɡræf/`) — *noun:* A recording barometer that continuously charts atmospheric pressure variations on a revolving drum, alerting polar navigators to incoming arctic fronts and pressure drops before the blizzard hits.
 
